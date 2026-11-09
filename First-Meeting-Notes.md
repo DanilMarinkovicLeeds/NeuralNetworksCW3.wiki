@@ -1,11 +1,11 @@
 *Before the meeting: briefly discussed a few ideas on WhatsApp (data poisoning, graph neural networks, efficiently updatable neural networks, CORA dataset…)*
 
 **ATTENDANCE**
-- Danil
+- Danil (minutes)
 - Diz
-- Damian
+- Damian (meeting lead)
 - Matteo
-- Fei-bi
+- Fei-bi (minutes)
 
 **MEETING LOG**
 
