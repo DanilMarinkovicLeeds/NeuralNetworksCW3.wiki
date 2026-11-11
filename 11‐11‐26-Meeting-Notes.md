@@ -1,6 +1,6 @@
 ### ATTENDANCE
 
-* Damian (meeting lead)
+* Demian (meeting lead)
 * Danil
 * Fei-bi (minutes)
 * Manuel
