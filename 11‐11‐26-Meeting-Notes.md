@@ -16,7 +16,7 @@
 
 * It would make the project better if we include GATv2 (How Attentive are Graph Attention Networks? - Brody et al. ICLR 2022) alongside the original GAT. The original GAT uses static attention and GATv2 uses dynamic attention.   
 
-* For the "sensitivity check rational", add dataset CiteSeer (sparser graph, so the attention mechanism has less neighbours to check out). 
+* For the "sensitivity check rationale", add the CiteSeer dataset (sparser graph, so the attention mechanism has less neighbours to check out). 
 
 * For controlable experiments and low runtime, avoid deep networks. Two layers and single head attention for the attention models. 
 
