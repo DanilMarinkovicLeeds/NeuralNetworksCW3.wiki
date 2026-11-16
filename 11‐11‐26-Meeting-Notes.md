@@ -3,7 +3,7 @@
 * Demian (meeting lead)
 * Danil
 * Fei-bi (minutes)
-* Manuel
+* Manuel (minutes)
 * Matteo - Late (notified before)
 
 ### MEETING LOG
