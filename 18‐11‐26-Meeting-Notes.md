@@ -3,7 +3,7 @@
 * Demian
 * Danil
 * Fei-bi (minutes)
-* Manuel 
+* Manuel (review)
 * Matteo
 
 ### AGENDA
@@ -28,7 +28,9 @@
 
 
 ### AI USE LOG
-
+* Understanding in the GAT self-attention step the purpose of concatenating the evolving node embeddings. 
+* How widespread is the 140, 500, 1000 split for the Cora dataset in training, validation and testing. 
+* Intuition behind why transductive node classification "works". 
 
 ### ACTIONS
 
