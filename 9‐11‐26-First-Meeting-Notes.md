@@ -4,7 +4,7 @@
 - Damian (meeting lead)
 - Danil (minutes)
 - Fei-bi (minutes)
-- Manuel
+- Manuel (review)
 - Matteo
 
 **MEETING LOG**
