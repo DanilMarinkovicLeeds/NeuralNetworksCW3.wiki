@@ -25,6 +25,7 @@
   * Scope: GAT vs GATv2 vs no attention, **[Manuel] talks about analysing weights to identify which nodes are getting more attention (lower for higher noise)**.
   * Measurement vs accuracy curve. [Demian] questions [Manuels] notes on comparing accuracy curves (injecting edges, original edges, self-loop (all agreed that self-loop is probably not possible)). Matching accuracy curve is not a good comparison because we may have the same curve but at different accuracy. [Demian] has concerns on relative to uniform attention? **NEEDS FURTHER DISCUSSION**
   * Where are we adding noise ( training or validation or test ) - Add uniformly random non-edges (see Brody paper), they add random noise. 
+* All rescoped the project; new question - GAT vs GATv2 better for transitive node classification with increasing noise. (see photo in group chat)
 
 
 ### AI USE LOG
@@ -40,6 +41,7 @@
 * [Demain] explain his question on relative to uniform attention.
 * [All] read Brody textbook.
 * [All] design nb3 skeliton
+* [All individual tasks (see photo in group chat)
 
 ### Future Meetings
 
