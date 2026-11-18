@@ -41,3 +41,4 @@
 
 ### Future Meetings
 
+* Friday 20/11/26
