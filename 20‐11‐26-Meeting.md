@@ -15,6 +15,9 @@ Understanding - Comparison of attention weights will be different for nodes with
 
 Explanation from Matteo of current NB1 notebook draft
 
+Plotted on whiteboard the word required for the three notebooks
+^ checked checkboxes to highlight TODOs and what has been done so far
+
 
 
 Decision: 
@@ -43,9 +46,11 @@ Which dataset to use for our sensitivity check
 Run out of memory 
 
 AI USE LOG
-Downloaded Brody paper and asked Claude to look at how they tune hyperparameters and whether they tune again for each noise level. Claude told us that they do not retune hyperparameters, they only tune once on clean graphs using validation score with early stopping, using Adam on standard OGB splits. 
+Downloaded Brody paper and asked Claude to look at how they tune hyperparameters and whether they tune again for each noise level. Claude told us that they do not retune hyperparameters; they only tune once on clean graphs using validation score with early stopping, using Adam on standard OGB splits. 
 
 ACTIONS
 Email Marc de Kampf for clarification on whether our question is okay regarding all our concerns
+
+Add plots to NB1 and explore turning hyperparameters 
 
 Future Meetings
