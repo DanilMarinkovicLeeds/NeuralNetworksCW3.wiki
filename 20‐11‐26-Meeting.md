@@ -81,7 +81,11 @@ Downloaded the Brody paper and asked Claude to review how they tune hyperparamet
 ## Actions
 
 - [ ] Email Marc de Kampf for clarification on whether our question is okay regarding all our concerns.
-- [ ] Add plots to NB1 and explore tuning hyperparameters.
+- [ ] Add plots to NB1 - Matteo
+- [ ] Explore tuning hyperparameters - Danil
+- [ ] Introduce noise to the dataset - Fei-bi
+- [ ] Write hypothesis - Damian
+- [ ] Start replicating NB1 code in NB2 - Manuel
 
 ## Future Meetings
 
