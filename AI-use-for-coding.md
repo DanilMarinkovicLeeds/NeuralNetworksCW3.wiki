@@ -8,3 +8,4 @@
 ## Other
 - Complex branch reverting and source control to strictly follow feature-branch system
 - .toml for dependencies accross the 3 notebooks
+- CUDA build of torch so training runs on an NVIDIA GPU (in pyproject.toml). Speed up 
