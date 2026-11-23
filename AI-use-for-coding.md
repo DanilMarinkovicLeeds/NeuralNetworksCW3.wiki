@@ -4,7 +4,7 @@
 ## Code
 - Plotting functions for NB2
 - Visuals and animations for NB3
-- Bugs spotting
+- Bug spotting
 
 ## Other
 - Complex branch reverting and source control to strictly follow feature-branch system
