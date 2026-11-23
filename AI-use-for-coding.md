@@ -6,6 +6,7 @@
 - Visuals and animations for NB3
 - Bug spotting
 - Printing format of intermediate states while training on different noise levels in NB2
+- Facilitate dataset loading in utils.py
 
 ## Other
 - Complex branch reverting and source control to strictly follow feature-branch system
