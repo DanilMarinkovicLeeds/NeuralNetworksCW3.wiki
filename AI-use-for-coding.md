@@ -5,6 +5,7 @@
 - Plotting functions for NB2
 - Visuals and animations for NB3
 - Bug spotting
+- Printing format of intermediate states while training on different noise levels in NB2
 
 ## Other
 - Complex branch reverting and source control to strictly follow feature-branch system
