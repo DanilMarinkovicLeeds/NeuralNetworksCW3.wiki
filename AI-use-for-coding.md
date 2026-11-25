@@ -15,3 +15,4 @@
 - pyproject.toml for dependencies, .gitignore accross the 3 notebooks
 - CUDA build of torch so training runs on an NVIDIA GPU (in pyproject.toml). Speed up 
 - Markdown polish and formatting
+- Latex adapting Brody et al. GAT terminology to UDL terminology
