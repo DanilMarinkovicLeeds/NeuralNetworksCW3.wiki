@@ -1,6 +1,7 @@
 ## Design
 - Best way to reuse NB1 in the rest of the notebooks, making sure it is aligned with the course's project statement
 - Moving encoded setup cell of NB3 to an external .py
+- Principles on how to explain concepts intuitively to people who have only our course's background
 
 ## Code
 - Plotting functions for NB2
