@@ -9,7 +9,7 @@
     - For the GIF, a description of all the scenes. A "machine" that is fed the training set and you can see how the weights get updated as the model trains. Also, an explanation of node embedding as a "colour vector". Inspiration from UDL. Had to prompt 5-10 times to get it right
     - For the other visuals, a direct prompt asking for what the picture is
 - Question environment
-- Bug spotting
+- Bug spotting in code
 - Printing format of intermediate states while training on different noise levels in NB2
 - Facilitate dataset loading in utils.py through a constant
 
