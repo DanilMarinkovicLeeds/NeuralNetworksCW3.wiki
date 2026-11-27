@@ -10,7 +10,6 @@
     - For the other visuals, a direct prompt asking for what the picture is
 - Question environment
 - Bug spotting in code
-- Printing format of intermediate states while training on different noise levels in NB2
 - Facilitate dataset loading in utils.py through a constant
 
 ## Other
