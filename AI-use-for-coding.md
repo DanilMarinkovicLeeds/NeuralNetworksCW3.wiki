@@ -1,9 +1,18 @@
-## Design
+## Models used
+- Qwen3.6-coding
+
+# Use strategy
+
+## How effective we found the models
+
+## Example use cases
+
+### Design
 - Best way to reuse NB1 in the rest of the notebooks, making sure it is aligned with the course's project statement
 - Moving encoded setup cell of NB3 to an external .py
 - Principles on how to explain concepts intuitively to people who have only our course's background
 
-## Code
+### Code
 - (Matteo) Assisted with the creation of plotting functions for NB1. Qwen3.6-coding was prompted to show example plots for a generic PyTorch Geometric GAT model, and the code was adapted for our use case. One example of where code was rejected was for our Box plot diagrams. Originally, the model provided a histogram with the best accuracy and standard deviation across seeds; however, this was rejected as we felt a box plot better showed results across every seed.
 - Plotting functions for NB2. It was specified to take both models and put them on a graph with the different noise levels
 - Visuals and animations for NB3
@@ -13,10 +22,7 @@
 - Bug spotting in code
 - Facilitate dataset loading in utils.py through a constant
 
-## Models used
-- Qwen3.6-coding
-
-## Other
+### Other
 - Complex branch reverting and source control to strictly follow feature-branch system. Pushing simultaneously to many branches
 - pyproject.toml for dependencies, .gitignore accross the 3 notebooks
 - CUDA build of torch so training runs on an NVIDIA GPU (in pyproject.toml). Speed up 
