@@ -13,6 +13,9 @@
 - Bug spotting in code
 - Facilitate dataset loading in utils.py through a constant
 
+## Models used
+- Qwen3.6-coding
+
 ## Other
 - Complex branch reverting and source control to strictly follow feature-branch system. Pushing simultaneously to many branches
 - pyproject.toml for dependencies, .gitignore accross the 3 notebooks
