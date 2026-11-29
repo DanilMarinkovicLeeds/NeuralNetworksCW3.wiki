@@ -1,7 +1,7 @@
 ## Models used
 - Qwen3.6-coding
 
-# Use strategy
+## Use strategy
 
 ## How effective we found the models
 
