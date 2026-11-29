@@ -4,6 +4,7 @@
 - Principles on how to explain concepts intuitively to people who have only our course's background
 
 ## Code
+- (Matteo) Assisted with the creation of plotting functions for NB1. Qwen3.6-coding was prompted to show example plots for a generic PyTorch Geometric GAT model, and the code was adapted for our use case. One example of where code was rejected was for our Box plot diagrams. Originally, the model provided a histogram with the best accuracy and standard deviation across seeds; however, this was rejected as we felt a box plot better showed results across every seed.
 - Plotting functions for NB2. It was specified to take both models and put them on a graph with the different noise levels
 - Visuals and animations for NB3
     - For the GIF, a description of all the scenes. A "machine" that is fed the training set and you can see how the weights get updated as the model trains. Also, an explanation of node embedding as a "colour vector". Inspiration from UDL. Had to prompt 5-10 times to get it right
