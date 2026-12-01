@@ -1,9 +1,12 @@
 ## Models used
 - Qwen3.6-coding
+- Claude 5.5 Opus
 
 ## Use strategy
 
 ## How effective we found the models
+-
+- Claude 5.5 Opus: very effective, especially at compiling big context windows and proposing code fixes that fit in the rest of the code. Proposed also very good design choices that we have adopted. However, often tries too much to fit in and bloats the code when a simple refactor would have done the trick.
 
 ## Example use cases
 
@@ -28,3 +31,4 @@
 - CUDA build of torch so training runs on an NVIDIA GPU (in pyproject.toml). Speed up 
 - Markdown polish and formatting
 - Latex adapting Brody et al. GAT terminology to UDL terminology
+- A report on the data we got after the results
