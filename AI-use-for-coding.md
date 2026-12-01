@@ -19,7 +19,7 @@
     - For the GIF, a description of all the scenes. A "machine" that is fed the training set and you can see how the weights get updated as the model trains. Also, an explanation of node embedding as a "colour vector". Inspiration from UDL. Had to prompt 5-10 times to get it right
     - For the other visuals, a direct prompt asking for the described picture
 - Question environment
-- Bug spotting and cleaning code for clarity
+- Bug spotting, cleaning code for clarity and error handling
 - Facilitate dataset loading in utils.py through a constant
 
 ### Other
