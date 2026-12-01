@@ -17,9 +17,9 @@
 - Plotting functions for NB2. It was specified to take both models and put them on a graph with the different noise levels
 - Visuals and animations for NB3
     - For the GIF, a description of all the scenes. A "machine" that is fed the training set and you can see how the weights get updated as the model trains. Also, an explanation of node embedding as a "colour vector". Inspiration from UDL. Had to prompt 5-10 times to get it right
-    - For the other visuals, a direct prompt asking for what the picture is
+    - For the other visuals, a direct prompt asking for the described picture
 - Question environment
-- Bug spotting in code
+- Bug spotting and cleaning code for clarity
 - Facilitate dataset loading in utils.py through a constant
 
 ### Other
