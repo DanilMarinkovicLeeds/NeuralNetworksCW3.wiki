@@ -31,4 +31,4 @@
 - CUDA build of torch so training runs on an NVIDIA GPU (in pyproject.toml). Speed up 
 - Markdown polish and formatting
 - Latex adapting Brody et al. GAT terminology to UDL terminology
-- A report on the data we got after the results on hparam tuning. Just to get an overview and an initial approximation before doing the full analysis ourselves
+- (Manuel) Generated a preliminary report on the hyperparameter tuning results to establish an initial overview before conducting our full manual analysis. However, after consulting with the group, I decided to reject the output as it risked pushing the boundaries of the AI policy
