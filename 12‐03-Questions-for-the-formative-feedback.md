@@ -3,3 +3,5 @@
 - utils.py has too much "main code" in it? What can a utils.py actually contain.
    - Answer:
 - Due to the amount of time it takes to train a network on noisy data it would not be feasible to include this in NB3 within 30 minutes. What is the requirement it to be considered teaching your findings to a student of another group. 
+   - Answer:
+- Is our base line (no noise) adequate or is something else required such as MLP instead.
