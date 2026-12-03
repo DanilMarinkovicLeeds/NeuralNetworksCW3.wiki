@@ -1,2 +1,3 @@
 - In the coursework brief, page 2 says "Where your question tests an existing claim, the baseline is your reproduction of that claim (e.g. a figure from UDL, or a result from the paper you chose).". We don't technically reproduce a published result because Brody et al. ran their noise experiment on OGB graphs and we test their explanation in a new setting instead (Amazon photo) and we justify why in NB2. What should we do about this.
    - Answer:
+- Due to the amount of time it takes to train a network on noisy data it would not be feasible to include this in NB3 within 30 minutes. What is the requirement it to be considered teaching your findings to a student of another group. 
