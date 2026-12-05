@@ -10,20 +10,30 @@
 
 ## Example use cases
 
+### Theory explanations
+- Understanding why you concatenate the vector instead of just dot product like in regular attention when computing self attention (pre-attention step) in the GAT. 
+- On why transductive node classification "works"
+- 
+
 ### Design
 - Best way to reuse NB1 in the rest of the notebooks, making sure it is aligned with the course's project statement
-- Moving encoded setup cell of NB3 to an external .py
+- (Manuel) Moving encoded setup cell of NB3 to an external .py. Rejected after consulting the group since it didn't favour readability
 - Principles on how to explain concepts intuitively to people who have only our course's background
+- Use our failed learning-rate-only tuning as a pilot study
+- The use of evalution seeds
+- Identified in Shchur et al. 2018 that they got very different results when they used different data splits in the transductive setting, which we had initially missed. We turned it into our sensitivity check
 
 ### Code
 - (Matteo) Assisted with the creation of plotting functions for NB1. Qwen3.6-coding was prompted to show example plots for a generic PyTorch Geometric GAT model, and the code was adapted for our use case. One example of where code was rejected was for our Box plot diagrams. Originally, the model provided a histogram with the best accuracy and standard deviation across seeds; however, this was rejected as we felt a box plot better showed results across every seed.
 - Plotting functions for NB2. It was specified to take both models and put them on a graph with the different noise levels
 - Visuals and animations for NB3
-    - For the GIF, a description of all the scenes. A "machine" that is fed the training set and you can see how the weights get updated as the model trains. Also, an explanation of node embedding as a "colour vector". Inspiration from UDL. Had to prompt 5-10 times to get it right
+    - (Manuel) For the GIF, a description of all the scenes. A "machine" that is fed the training set and you can see how the weights get updated as the model trains. Also, an explanation of node embedding as a "colour vector". Inspiration from UDL. Had to prompt 5-10 times to get it right. However, some people felt that it was a gimmick and too long. We decided in the end to reject the GIF and use simple pictures instead
     - For the other visuals, a direct prompt asking for the described picture
 - Question environment
 - Bug spotting, cleaning code for clarity and error handling
 - Facilitate dataset loading in utils.py through a constant
+- Sobol sequence to generate the grid
+- Balance of sobol sequence conserved only when number of points is a power of 2 and its first point is not skipped
 
 ### Other
 - Complex branch reverting and source control to strictly follow feature-branch system. Pushing simultaneously to many branches
