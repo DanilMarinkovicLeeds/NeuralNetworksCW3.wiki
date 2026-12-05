@@ -11,9 +11,8 @@
 ## Example use cases
 
 ### Theory explanations
-- Understanding why you concatenate the vector instead of just dot product like in regular attention when computing self attention (pre-attention step) in the GAT. 
+- Understanding why you concatenate the vector instead of just dot product like in regular attention when computing self attention (pre-attention step) in the GAT
 - On why transductive node classification "works"
-- 
 
 ### Design
 - Best way to reuse NB1 in the rest of the notebooks, making sure it is aligned with the course's project statement
@@ -42,3 +41,4 @@
 - Markdown polish and formatting
 - Latex adapting Brody et al. GAT terminology to UDL terminology
 - (Manuel) Generated a preliminary report on the hyperparameter tuning results to establish an initial overview before conducting our full manual analysis. However, after consulting with the group, I decided to reject the output as it risked pushing the boundaries of the AI policy
+- Finding papers directly relevant to our project framing and questions we had along the way
