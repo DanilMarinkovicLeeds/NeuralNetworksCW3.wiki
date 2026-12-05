@@ -14,6 +14,7 @@ TBC
 ## What we'd do next
 Scale for a larger dataset
 XXX based on whether our hypothesis was true or not (did GATv2 perform better due to assigning less attention)
+Higher noise levels (p > 0.5).
 
 ## Individual parts
 ### Fei-bi
