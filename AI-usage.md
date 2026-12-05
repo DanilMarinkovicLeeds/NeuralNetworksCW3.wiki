@@ -32,7 +32,6 @@
 - Bug spotting, cleaning code for clarity and error handling
 - Facilitate dataset loading in utils.py through a constant
 - Sobol sequence to generate the grid
-- Balance of sobol sequence conserved only when number of points is a power of 2 and its first point is not skipped
 
 ### Other
 - Complex branch reverting and source control to strictly follow feature-branch system. Pushing simultaneously to many branches
