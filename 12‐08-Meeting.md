@@ -1,8 +1,8 @@
 ### ATTENDANCE
--Manuel
--Danil
--Fei-bi
--Matteo
+- Manuel
+- Danil
+- Fei-bi
+- Matteo
 - ABSENT Demian
 
 ### AGENDA
