@@ -41,3 +41,4 @@
 - Latex adapting Brody et al. GAT terminology to UDL terminology
 - (Manuel) Generated a preliminary report on the hyperparameter tuning results to establish an initial overview before conducting our full manual analysis. However, after consulting with the group, I decided to reject the output as it risked pushing the boundaries of the AI policy
 - Finding papers directly relevant to our project framing and questions we had along the way
+- Searching papers for specific sections
