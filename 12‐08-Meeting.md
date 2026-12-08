@@ -27,7 +27,7 @@ Discuss results on how GAT and GATv2 assign attention
 ### ACTIONS
 - Fei-bi: Plot difference in attention weights, Get rid of code that saves unused cache (inc code that checks if data used correct patience)
 - Danil: NB2 noise analysis, Cleaning up NB2 branch, add markdown to NB2 to help clarify and group the code cells
-- Manuel: Update his PR to include only the changes to NB2 (no data changes). Investigate JSON files to ensure only required information is saved (to reduce file size)
+- Manuel: Update his PR to include only the changes to NB2 (no data changes). Investigate JSON files to ensure only required information is saved (to reduce file size). Presentation and script
 - Matteo: Update project log (meeting section), create new challenge statement using template (for submission), chase Jonathan on file size limit increase 
 - Demian: Analyze the attention weight diagrams Fei-bi is plotting
 - ALL:  add to AI use log
