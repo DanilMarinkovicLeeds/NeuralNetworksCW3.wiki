@@ -1,6 +1,6 @@
 ## The question
 
-As random fake links are added to a co-purchase graph, does GATv2 give less weight than GAT to the fake neighbours these links create, and if GATv2 loses less accuracy, does that explain why?
+As random fake links are added to a co-purchase graph, does GATv2 give less weight than GAT to the fake neighbours these links create, and, if GATv2 loses less accuracy, does that explain why?
 
 ## What we did
 * Read Ch. 13 UDL and Brody et al. Paper which formed our base understanding of Graph attention networks and dynamic vs static attention
