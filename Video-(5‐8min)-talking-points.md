@@ -17,16 +17,21 @@ XXX based on whether our hypothesis was true or not (did GATv2 perform better du
 Higher noise levels (p > 0.5).
 
 ## Individual parts (3 points)
+
 ### Fei-bi
 * Wrote significant parts of NB3
 * Weight analysis
 * Significant contributions to project scope
+
 ### Matteo
 * Created the first draft of NB1, which included writing the training loop, creating the models and loading the datasets using PyTorch Geometric.
 * Implemented Quick = True in NB1 and its design was reused for NB2.
 * Reviewed PRs and provided feedback where required.
 
 ### Manuel
+* Final hparam tuning of NB2 and experimental protocol
+* Wrote significant parts of NB3
+* Significant contributions to project question and testing it
 
 ### Demian
 
